@@ -1,0 +1,1624 @@
+<!DOCTYPE html>
+<html lang="ms" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carta Organisasi JPKK PTSS | Jawatankuasa Pelajar Kolej Kediaman</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cinzel (Official Poster Serif), Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Plus Jakarta Sans', 'sans-serif'],
+                        poster: ['Cinzel', 'serif'],
+                    },
+                    colors: {
+                        jpkkpurple: {
+                            50: '#fdf2f8',
+                            100: '#fce7f3',
+                            600: '#9d174d',
+                            700: '#701a75',
+                            800: '#581c87',
+                            900: '#3b0764',
+                            950: '#24043d',
+                        },
+                        jpkkpink: {
+                            200: '#fbcfe8',
+                            300: '#f9a8d4',
+                            400: '#f472b6',
+                            500: '#ec4899',
+                            600: '#db2777',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Official JPKK Logo Purple-Magenta Sunburst Styling */
+        .poster-purple-bg {
+            background: radial-gradient(circle at 50% 35%, #a21caf 0%, #6b21a8 48%, #2e064d 100%);
+        }
+        /* Pink-Magenta Corner-Bracket Nameplate */
+        .jpkk-nameplate {
+            position: relative;
+            background: linear-gradient(180deg, rgba(46, 6, 77, 0.95) 0%, rgba(28, 3, 48, 0.98) 100%);
+            border: 1.5px solid rgba(244, 114, 182, 0.55);
+            box-shadow: 0 10px 25px -5px rgba(28, 3, 48, 0.55);
+        }
+        .jpkk-nameplate::before,
+        .jpkk-nameplate::after {
+            content: '';
+            position: absolute;
+            width: 14px;
+            height: 14px;
+            border-color: #f472b6;
+            border-style: solid;
+            pointer-events: none;
+        }
+        .jpkk-nameplate::before {
+            top: -2px;
+            left: -2px;
+            border-width: 2.5px 0 0 2.5px;
+            border-top-left-radius: 6px;
+        }
+        .jpkk-nameplate::after {
+            bottom: -2px;
+            right: -2px;
+            border-width: 0 2.5px 2.5px 0;
+            border-bottom-right-radius: 6px;
+        }
+        .pink-ribbon-line {
+            background: linear-gradient(90deg, transparent 0%, #db2777 25%, #f9a8d4 50%, #db2777 75%, transparent 100%);
+        }
+    </style>
+</head>
+<body class="bg-fuchsia-50/40 text-slate-800 antialiased selection:bg-jpkkpink-400 selection:text-jpkkpurple-950">
+
+    <!-- ==================== NAVIGATION BAR ==================== -->
+    <header class="sticky top-0 z-50 bg-jpkkpurple-950/95 backdrop-blur-md border-b border-jpkkpink-500/30 shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo & Brand -->
+                <a href="#utama" class="flex items-center space-x-3 group">
+                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-jpkkpink-500 to-jpkkpurple-700 flex items-center justify-center text-white font-extrabold text-xl shadow-md group-hover:scale-105 transition-transform border border-jpkkpink-300/60">
+                        <i class="fa-solid fa-house-chimney"></i>
+                    </div>
+                    <div>
+                        <span class="font-heading font-extrabold text-white text-base sm:text-lg tracking-tight block leading-none">
+                            JPKK <span class="text-jpkkpink-400">PTSS</span>
+                        </span>
+                        <span class="text-[10px] sm:text-[11px] text-pink-200 uppercase tracking-wider font-semibold block mt-1">
+                            Politeknik Tuanku Syed Sirajuddin
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Menu -->
+                <nav class="hidden lg:flex items-center space-x-1">
+                    <a href="#utama" class="px-3 py-2 rounded-lg text-sm font-medium text-pink-100 hover:text-jpkkpink-300 hover:bg-white/5 transition">Utama</a>
+                    <a href="#carta-jpkk" class="px-3 py-2 rounded-lg text-sm font-medium text-pink-100 hover:text-jpkkpink-300 hover:bg-white/5 transition">Carta JPKK</a>
+                    <a href="#ketua-blok" class="px-3 py-2 rounded-lg text-sm font-medium text-pink-100 hover:text-jpkkpink-300 hover:bg-white/5 transition">Ketua Blok (9)</a>
+                    <a href="#carta-warden" class="px-3 py-2 rounded-lg text-sm font-medium text-pink-100 hover:text-jpkkpink-300 hover:bg-white/5 transition">Warden</a>
+                    <a href="#tentang" class="px-3 py-2 rounded-lg text-sm font-medium text-pink-100 hover:text-jpkkpink-300 hover:bg-white/5 transition">Visi & Misi</a>
+                    <a href="#aktiviti" class="px-3 py-2 rounded-lg text-sm font-medium text-pink-100 hover:text-jpkkpink-300 hover:bg-white/5 transition">Aktiviti & Info</a>
+                    <a href="#aduan" class="ml-2 px-4 py-2.5 rounded-xl text-sm font-bold bg-gradient-to-r from-jpkkpink-500 to-jpkkpink-600 text-white hover:from-jpkkpink-400 hover:to-jpkkpink-500 shadow-md transition flex items-center gap-2">
+                        <i class="fa-solid fa-bullhorn"></i> Aduan
+                    </a>
+                </nav>
+
+                <!-- Edit Mode Toggle & Mobile Menu Button -->
+                <div class="flex items-center gap-2">
+                    <button id="toggleEditModeBtn" onclick="toggleEditMode()" title="Aktifkan Mod Suntingan untuk mengemas kini nama & foto" class="px-3 py-2 rounded-xl text-xs font-semibold bg-jpkkpurple-900 text-jpkkpink-300 border border-jpkkpink-500/40 hover:bg-jpkkpurple-800 transition flex items-center gap-1.5">
+                        <i class="fa-solid fa-pen-to-square"></i>
+                        <span class="hidden sm:inline" id="editModeLabel">Mod Sunting</span>
+                    </button>
+
+                    <button id="mobileMenuBtn" onclick="toggleMobileMenu()" aria-label="Buka Menu" class="lg:hidden p-2.5 rounded-xl text-pink-100 hover:bg-jpkkpurple-900 focus:outline-none">
+                        <i class="fa-solid fa-bars text-xl" id="mobileMenuIcon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobileMenu" class="hidden lg:hidden bg-jpkkpurple-900 border-t border-jpkkpink-500/20 px-4 pt-2 pb-5 space-y-1">
+            <a href="#utama" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-jpkkpurple-800">Utama</a>
+            <a href="#carta-jpkk" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-jpkkpurple-800">Carta Organisasi JPKK (Sesi I 2026/2027)</a>
+            <a href="#ketua-blok" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-jpkkpurple-800">Carta Organisasi Ketua Blok (9 Blok)</a>
+            <a href="#carta-warden" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-jpkkpurple-800">Carta Organisasi Warden</a>
+            <a href="#tentang" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-jpkkpurple-800">Tentang JPKK, Visi & Misi</a>
+            <a href="#aktiviti" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-jpkkpurple-800">Aktiviti & Peraturan Kamsis</a>
+            <a href="#aduan" onclick="closeMobileMenu()" class="block mt-2 px-4 py-3 rounded-xl text-base font-bold text-center bg-gradient-to-r from-jpkkpink-500 to-jpkkpink-600 text-white">Borang Aduan & Cadangan</a>
+        </div>
+    </header>
+
+    <!-- Edit Mode Banner (Hidden by default) -->
+    <div id="editBanner" class="hidden bg-gradient-to-r from-jpkkpink-500 to-purple-600 text-white py-2.5 px-4 text-center text-xs sm:text-sm font-semibold shadow-inner">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-4">
+            <span>
+                <i class="fa-solid fa-circle-info mr-1.5"></i>
+                <strong>Mod Suntingan Aktif:</strong> Klik pada mana-mana kad JPKK, Ketua Blok, atau Warden untuk muat naik gambar rasmi berblazer & kemaskini nama.
+            </span>
+            <button onclick="resetDefaultData()" class="px-3 py-1 rounded-lg bg-jpkkpurple-950 text-jpkkpink-300 hover:bg-jpkkpurple-900 text-xs font-bold transition shadow-sm">
+                <i class="fa-solid fa-rotate-left mr-1"></i> Reset ke Data Asal Poster
+            </button>
+        </div>
+    </div>
+
+    <!-- ==================== 1. HERO SECTION (PTSS OFFICIAL PURPLE-PINK THEME) ==================== -->
+    <section id="utama" class="relative overflow-hidden poster-purple-bg text-white py-16 sm:py-24 lg:py-28 border-b-4 border-jpkkpink-500">
+        <!-- Decorative Pink Corner Arcs -->
+        <div class="absolute top-0 left-0 w-48 sm:w-72 h-48 sm:h-72 border-b-2 border-r-2 border-jpkkpink-300/35 rounded-br-full pointer-events-none"></div>
+        <div class="absolute top-0 right-0 w-48 sm:w-72 h-48 sm:h-72 border-b-2 border-l-2 border-jpkkpink-300/35 rounded-bl-full pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 w-48 sm:w-72 h-48 sm:h-72 border-t-2 border-r-2 border-jpkkpink-300/35 rounded-tr-full pointer-events-none"></div>
+        <div class="absolute bottom-0 right-0 w-48 sm:w-72 h-48 sm:h-72 border-t-2 border-l-2 border-jpkkpink-300/35 rounded-tl-full pointer-events-none"></div>
+
+        <!-- Subtle Background JPKK House Watermark -->
+        <div class="absolute inset-0 flex items-center justify-center opacity-[0.07] pointer-events-none select-none">
+            <div class="text-center">
+                <i class="fa-solid fa-house-chimney text-[260px] sm:text-[360px] text-white"></i>
+                <div class="font-heading font-black text-7xl sm:text-9xl tracking-widest -mt-8">JPKK</div>
+            </div>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <!-- Top Institutional Strip -->
+            <div class="flex flex-wrap items-center justify-center gap-3 sm:gap-6 mb-7">
+                <span class="px-3.5 py-1.5 rounded-xl bg-white/10 border border-jpkkpink-300/40 backdrop-blur-sm text-xs sm:text-sm font-bold tracking-wider uppercase text-white">
+                    <i class="fa-solid fa-landmark text-jpkkpink-300 mr-1.5"></i> Kementerian Pendidikan Tinggi
+                </span>
+                <span class="px-3.5 py-1.5 rounded-xl bg-white/10 border border-jpkkpink-300/40 backdrop-blur-sm text-xs sm:text-sm font-bold tracking-wider uppercase text-jpkkpink-200">
+                    Politeknik Tuanku Syed Sirajuddin (PTSS)
+                </span>
+            </div>
+
+            <!-- Main Poster Title -->
+            <h1 class="font-poster text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-[0.14em] text-white drop-shadow-md uppercase">
+                Portal Rasmi JPKK
+            </h1>
+
+            <p class="mt-3 font-heading text-base sm:text-xl lg:text-2xl font-bold tracking-[0.18em] text-jpkkpink-300 uppercase">
+                Jawatankuasa Pelajar Kolej Kediaman
+            </p>
+            <p class="mt-1.5 font-heading text-sm sm:text-lg font-bold tracking-[0.15em] text-white/95 uppercase">
+                Politeknik Tuanku Syed Sirajuddin
+            </p>
+
+            <div class="mt-4 inline-flex items-center gap-2.5 px-6 py-2 rounded-full bg-jpkkpurple-950/80 border border-jpkkpink-400/70 text-jpkkpink-200 text-xs sm:text-base font-extrabold tracking-[0.2em] uppercase shadow-lg">
+                <span>SESI : I 2026 / 2027</span>
+            </div>
+
+            <div class="w-48 sm:w-80 h-0.5 pink-ribbon-line mx-auto my-7"></div>
+
+            <p class="max-w-2xl mx-auto text-sm sm:text-base text-pink-100/90 leading-relaxed">
+                “Bersatu Memimpin, Kebajikan Terjamin” — Laman informasi rasmi barisan kepimpinan Jawatankuasa Pelajar Kolej Kediaman (JPKK), Ketua Blok (9 Blok) dan Barisan Warden Kamsis PTSS.
+            </p>
+
+            <!-- Quick Action Buttons -->
+            <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#carta-jpkk" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-gradient-to-r from-jpkkpink-500 to-jpkkpink-600 hover:from-jpkkpink-400 hover:to-jpkkpink-500 text-white font-extrabold text-sm sm:text-base shadow-lg transition flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-sitemap"></i> Carta Organisasi JPKK
+                </a>
+                <a href="#ketua-blok" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-jpkkpurple-950/80 hover:bg-jpkkpurple-900 text-jpkkpink-200 border border-jpkkpink-400/50 backdrop-blur-sm font-bold text-sm sm:text-base transition flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-building-user"></i> Ketua Blok (9 Blok)
+                </a>
+                <a href="#aduan" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/25 backdrop-blur-sm font-semibold text-sm sm:text-base transition flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-comment-dots text-jpkkpink-300"></i> Borang Aduan
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 2. CARTA ORGANISASI JPKK (EXACT POSTER LAYOUT & NAMES) ==================== -->
+    <section id="carta-jpkk" class="relative overflow-hidden poster-purple-bg py-16 sm:py-24 text-white border-b-4 border-jpkkpink-500">
+        <!-- Pink Corner Accents -->
+        <div class="absolute top-0 left-0 w-40 h-40 border-b-2 border-r-2 border-jpkkpink-300/30 rounded-br-full pointer-events-none"></div>
+        <div class="absolute top-0 right-0 w-40 h-40 border-b-2 border-l-2 border-jpkkpink-300/30 rounded-bl-full pointer-events-none"></div>
+
+        <!-- Subtle Center Watermark Emblem matching JPKK Diamond Logo -->
+        <div class="absolute inset-0 flex items-center justify-center opacity-[0.08] pointer-events-none select-none">
+            <div class="flex flex-col items-center">
+                <div class="w-72 h-72 sm:w-96 sm:h-96 rotate-45 border-[18px] border-white rounded-3xl flex items-center justify-center">
+                    <i class="fa-solid fa-house text-[140px] sm:text-[190px] -rotate-45 text-white"></i>
+                </div>
+                <span class="font-heading font-black text-6xl sm:text-8xl tracking-widest mt-10">JPKK</span>
+                <span class="font-heading font-bold text-sm sm:text-xl tracking-[0.25em] mt-2">JAWATANKUASA PELAJAR KOLEJ KEDIAMAN</span>
+            </div>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Poster Header Block -->
+            <div class="text-center max-w-4xl mx-auto mb-12 sm:mb-16">
+                <div class="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-jpkkpurple-950/75 border border-jpkkpink-400/50 text-jpkkpink-200 text-xs font-bold tracking-widest uppercase mb-3">
+                    <i class="fa-solid fa-star text-jpkkpink-400"></i> Majlis Tertinggi & Exco
+                </div>
+                <h2 class="font-poster text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-[0.16em] text-white uppercase drop-shadow">
+                    Carta Organisasi
+                </h2>
+                <p class="mt-2 font-heading text-sm sm:text-lg font-bold tracking-[0.18em] text-jpkkpink-300 uppercase">
+                    Jawatankuasa Pelajar Kolej Kediaman
+                </p>
+                <p class="mt-1 font-heading text-xs sm:text-base font-bold tracking-[0.15em] text-white/95 uppercase">
+                    Politeknik Tuanku Syed Sirajuddin • Sesi : I 2026 / 2027
+                </p>
+
+                <div class="mt-5 inline-flex items-center gap-2 text-xs text-pink-100 bg-jpkkpurple-950/75 px-4 py-2 rounded-full border border-jpkkpink-400/35">
+                    <i class="fa-solid fa-camera text-jpkkpink-400"></i>
+                    <span>Klik pada mana-mana ahli untuk muat naik foto rasmi berblazer atau sunting nama.</span>
+                </div>
+            </div>
+
+            <!-- 3-Row Exact Poster Hierarchy -->
+            <div id="jpkkChartContainer" class="space-y-12 sm:space-y-14">
+                <!-- ROW 1: Timbalan Pengerusi 1 (Left) | PENGERUSI (Elevated Center) | Timbalan Pengerusi 2 (Right) -->
+                <div id="jpkk-row-1" class="grid grid-cols-1 md:grid-cols-3 gap-8 items-end max-w-5xl mx-auto"></div>
+
+                <!-- ROW 2: Bendahari (Left) | SETIAUSAHA AGONG (Elevated Center) | Setiausaha Kerja (Right) -->
+                <div id="jpkk-row-2" class="grid grid-cols-1 md:grid-cols-3 gap-8 items-end max-w-5xl mx-auto"></div>
+
+                <!-- ROW 3: Exco Kerohanian | Exco Kebajikan | Exco Disiplin | Exco Multimedia -->
+                <div id="jpkk-row-3" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto pt-2"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 3. CARTA ORGANISASI KETUA BLOK (9 BLOK) ==================== -->
+    <section id="ketua-blok" class="py-16 sm:py-24 bg-fuchsia-50/50 border-b border-pink-200/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Header -->
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="text-xs font-bold uppercase tracking-widest text-jpkkpurple-800 bg-jpkkpurple-100 px-3.5 py-1.5 rounded-full border border-jpkkpurple-600/20">
+                    Kepimpinan Aras & Blok PTSS
+                </span>
+                <h2 class="mt-3 font-poster text-2xl sm:text-4xl font-extrabold text-jpkkpurple-950 tracking-wide uppercase">
+                    Carta Organisasi Ketua Blok
+                </h2>
+                <p class="mt-3 text-slate-600 text-sm sm:text-base">
+                    Barisan Ketua Blok yang bertanggungjawab menyelaras kebajikan, disiplin dan kebersihan di kesemua <strong>9 Blok Kediaman PTSS</strong> (4 Blok Siswa & 5 Blok Siswi).
+                </p>
+
+                <!-- Filter Tabs -->
+                <div class="mt-7 inline-flex flex-wrap justify-center gap-2 p-1.5 rounded-2xl bg-white border border-pink-200 shadow-sm">
+                    <button onclick="filterKetuaBlok('all')" id="filter-btn-all" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-jpkkpurple-800 text-jpkkpink-200 shadow-sm transition">
+                        Semua Blok (9)
+                    </button>
+                    <button onclick="filterKetuaBlok('siswa')" id="filter-btn-siswa" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-slate-600 hover:text-jpkkpurple-900 transition flex items-center gap-1.5">
+                        <i class="fa-solid fa-mars text-jpkkpurple-700"></i> Blok Siswa / Boys (4)
+                    </button>
+                    <button onclick="filterKetuaBlok('siswi')" id="filter-btn-siswi" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-slate-600 hover:text-jpkkpink-600 transition flex items-center gap-1.5">
+                        <i class="fa-solid fa-venus text-jpkkpink-600"></i> Blok Siswi / Girls (5)
+                    </button>
+                </div>
+            </div>
+
+            <div class="space-y-12">
+                <!-- Category 1: Blok Siswa (Boys - B7, A3, A4, A5) -->
+                <div id="section-blok-siswa" class="bg-gradient-to-br from-jpkkpurple-900 to-jpkkpurple-950 rounded-3xl p-6 sm:p-8 border-2 border-jpkkpink-500/40 shadow-xl text-white">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-6 mb-7 border-b border-jpkkpink-500/25">
+                        <div class="flex items-center gap-3.5">
+                            <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-jpkkpink-400 to-jpkkpink-600 text-white flex items-center justify-center text-xl shadow-md">
+                                <i class="fa-solid fa-mars"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-heading text-lg sm:text-xl font-extrabold text-white">Ketua Blok Siswa (Boys)</h3>
+                                <p class="text-xs text-pink-200">4 Blok Kediaman Siswa • Blok B7, A3, A4 & A5</p>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 rounded-lg bg-jpkkpurple-800 border border-jpkkpink-400/50 text-jpkkpink-200 text-xs font-extrabold">BLOK B7</span>
+                            <span class="px-3 py-1 rounded-lg bg-jpkkpurple-800 border border-jpkkpink-400/50 text-jpkkpink-200 text-xs font-extrabold">BLOK A3</span>
+                            <span class="px-3 py-1 rounded-lg bg-jpkkpurple-800 border border-jpkkpink-400/50 text-jpkkpink-200 text-xs font-extrabold">BLOK A4</span>
+                            <span class="px-3 py-1 rounded-lg bg-jpkkpurple-800 border border-jpkkpink-400/50 text-jpkkpink-200 text-xs font-extrabold">BLOK A5</span>
+                        </div>
+                    </div>
+
+                    <div id="ketua-blok-siswa-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+                </div>
+
+                <!-- Category 2: Blok Siswi (Girls - B1, B2, B3, B4, B5) -->
+                <div id="section-blok-siswi" class="bg-gradient-to-br from-jpkkpurple-900 to-jpkkpurple-950 rounded-3xl p-6 sm:p-8 border-2 border-jpkkpink-500/40 shadow-xl text-white">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-6 mb-7 border-b border-jpkkpink-500/25">
+                        <div class="flex items-center gap-3.5">
+                            <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-jpkkpink-400 to-jpkkpink-600 text-white flex items-center justify-center text-xl shadow-md">
+                                <i class="fa-solid fa-venus"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-heading text-lg sm:text-xl font-extrabold text-white">Ketua Blok Siswi (Girls)</h3>
+                                <p class="text-xs text-pink-200">5 Blok Kediaman Siswi • Blok B1, B2, B3, B4 & B5</p>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 rounded-lg bg-jpkkpurple-800 border border-jpkkpink-400/50 text-jpkkpink-200 text-xs font-extrabold">BLOK B1</span>
+                            <span class="px-3 py-1 rounded-lg bg-jpkkpurple-800 border border-jpkkpink-400/50 text-jpkkpink-200 text-xs font-extrabold">BLOK B2</span>
+                            <span class="px-3 py-1 rounded-lg bg-jpkkpurple-800 border border-jpkkpink-400/50 text-jpkkpink-200 text-xs font-extrabold">BLOK B3</span>
+                            <span class="px-3 py-1 rounded-lg bg-jpkkpurple-800 border border-jpkkpink-400/50 text-jpkkpink-200 text-xs font-extrabold">BLOK B4</span>
+                            <span class="px-3 py-1 rounded-lg bg-jpkkpurple-800 border border-jpkkpink-400/50 text-jpkkpink-200 text-xs font-extrabold">BLOK B5</span>
+                        </div>
+                    </div>
+
+                    <div id="ketua-blok-siswi-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. CARTA ORGANISASI WARDEN ==================== -->
+    <section id="carta-warden" class="py-16 sm:py-24 bg-white border-b border-pink-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-xs font-bold uppercase tracking-widest text-jpkkpurple-800 bg-jpkkpurple-100 px-3.5 py-1.5 rounded-full">
+                    Pengurusan & Penyeliaan Kamsis
+                </span>
+                <h2 class="mt-3 font-poster text-2xl sm:text-4xl font-extrabold text-jpkkpurple-950 uppercase tracking-wide">
+                    Carta Organisasi Barisan Warden
+                </h2>
+                <p class="mt-3 text-slate-600 text-sm sm:text-base">
+                    Pegawai penasihat dan penyelia kolej kediaman Politeknik Tuanku Syed Sirajuddin yang bertanggungjawab memantau keselamatan, disiplin serta kebajikan penghuni.
+                </p>
+            </div>
+
+            <!-- Ketua Warden Highlight -->
+            <div id="warden-head" class="max-w-md mx-auto mb-10"></div>
+
+            <!-- Barisan Warden Blok Grid -->
+            <div id="warden-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+
+            <!-- Info Waktu Bertugas Pejabat Warden -->
+            <div class="mt-12 poster-purple-bg text-white rounded-3xl p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl border border-jpkkpink-500/40">
+                <div class="flex items-start gap-4">
+                    <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-jpkkpink-400 to-jpkkpink-600 text-white flex items-center justify-center text-xl shrink-0 shadow">
+                        <i class="fa-solid fa-clock"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-heading font-bold text-lg text-white">Waktu Operasi Pejabat Pengurusan Kamsis & Warden Bertugas</h4>
+                        <p class="text-sm text-pink-100 mt-1">
+                            Pejabat Kamsis PTSS: Isnin – Jumaat (8:00 Pagi – 5:00 Petang) • Warden Bertugas Harian: Selepas 5:00 Petang & Hujung Minggu (Kecemasan Sahaja).
+                        </p>
+                    </div>
+                </div>
+                <a href="#info-kamsis" class="shrink-0 px-5 py-3 rounded-xl bg-jpkkpurple-950/80 hover:bg-jpkkpurple-950 text-jpkkpink-200 font-bold text-sm border border-jpkkpink-400/50 transition">
+                    Lihat Talian Kecemasan <i class="fa-solid fa-arrow-right ml-1.5"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. TENTANG JPKK, VISI & MISI ==================== -->
+    <section id="tentang" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14">
+            <span class="text-xs font-bold uppercase tracking-widest text-jpkkpurple-800 bg-jpkkpurple-100 px-3.5 py-1.5 rounded-full">Pengenalan & Hala Tuju</span>
+            <h2 class="mt-3 font-poster text-2xl sm:text-4xl font-extrabold text-jpkkpurple-950 uppercase">Tentang JPKK, Visi & Misi</h2>
+            <p class="mt-4 text-slate-600 text-sm sm:text-base leading-relaxed">
+                <strong>Jawatankuasa Pelajar Kolej Kediaman (JPKK) Politeknik Tuanku Syed Sirajuddin</strong> merupakan badan kepimpinan pelajar yang dilantik secara rasmi oleh pihak Pengurusan Kolej Kediaman. Kami bertindak sebagai penghubung utama antara penghuni kamsis dengan barisan warden serta pengurusan politeknik.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <!-- Visi Card -->
+            <div class="bg-white rounded-3xl p-8 shadow-sm border border-pink-100 hover:border-jpkkpink-400 hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+                <div class="w-14 h-14 rounded-2xl bg-jpkkpurple-900 text-jpkkpink-300 flex items-center justify-center text-2xl mb-6 shadow-md">
+                    <i class="fa-solid fa-eye"></i>
+                </div>
+                <h3 class="font-heading text-xl font-bold text-jpkkpurple-950 mb-3">Visi Kami</h3>
+                <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                    Menjadikan Kolej Kediaman PTSS sebagai pusat kediaman pelajar yang kondusif, berdisiplin, selamat dan cemerlang dalam melahirkan graduan TVET holistik berteraskan nilai kepimpinan dan perpaduan.
+                </p>
+                <div class="mt-6 pt-4 border-t border-pink-50 flex items-center text-xs font-semibold text-jpkkpurple-800">
+                    <i class="fa-solid fa-award text-jpkkpink-600 mr-2"></i> Kecemerlangan Sahsiah & Kediaman
+                </div>
+            </div>
+
+            <!-- Misi Card -->
+            <div class="poster-purple-bg text-white rounded-3xl p-8 shadow-xl border border-jpkkpink-400/50 hover:-translate-y-1 transition-all duration-300">
+                <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-jpkkpink-400 to-jpkkpink-600 text-white flex items-center justify-center text-2xl mb-6 shadow-md">
+                    <i class="fa-solid fa-bullseye"></i>
+                </div>
+                <h3 class="font-heading text-xl font-bold text-white mb-4">Misi Kami</h3>
+                <ul class="space-y-3 text-sm text-pink-100">
+                    <li class="flex items-start gap-2.5">
+                        <i class="fa-solid fa-circle-check text-jpkkpink-300 mt-1 shrink-0"></i>
+                        <span>Menjaga kebajikan, keselamatan dan keselesaan seluruh penghuni kolej kediaman secara proaktif.</span>
+                    </li>
+                    <li class="flex items-start gap-2.5">
+                        <i class="fa-solid fa-circle-check text-jpkkpink-300 mt-1 shrink-0"></i>
+                        <span>Menjadi medium komunikasi yang telus dan efektif antara penghuni dengan pihak pengurusan warden.</span>
+                    </li>
+                    <li class="flex items-start gap-2.5">
+                        <i class="fa-solid fa-circle-check text-jpkkpink-300 mt-1 shrink-0"></i>
+                        <span>Menganjurkan program pembangunan rohani, sukan, kebudayaan dan kesukarelawanan yang berimpak tinggi.</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Objektif Utama Card -->
+            <div class="bg-white rounded-3xl p-8 shadow-sm border border-pink-100 hover:border-jpkkpink-400 hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+                <div class="w-14 h-14 rounded-2xl bg-pink-100 text-jpkkpink-600 flex items-center justify-center text-2xl mb-6 shadow-sm">
+                    <i class="fa-solid fa-compass"></i>
+                </div>
+                <h3 class="font-heading text-xl font-bold text-jpkkpurple-950 mb-4">Objektif Utama</h3>
+                <ul class="space-y-3 text-sm text-slate-600">
+                    <li class="flex items-start gap-2.5">
+                        <span class="w-5 h-5 rounded-full bg-jpkkpurple-100 text-jpkkpurple-900 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">1</span>
+                        <span>Memupuk semangat kekitaan dan keharmonian dalam kalangan penghuni berbilang kaum.</span>
+                    </li>
+                    <li class="flex items-start gap-2.5">
+                        <span class="w-5 h-5 rounded-full bg-jpkkpurple-100 text-jpkkpurple-900 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">2</span>
+                        <span>Memastikan pematuhan peraturan kamsis bagi menjamin ketenteraman awam dan fasiliti.</span>
+                    </li>
+                    <li class="flex items-start gap-2.5">
+                        <span class="w-5 h-5 rounded-full bg-jpkkpurple-100 text-jpkkpurple-900 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">3</span>
+                        <span>Melatih daya kepimpinan dan pengurusan organisasi dalam kalangan barisan pelajar PTSS.</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 6. AKTIVITI, PERATURAN & INFO KAMSIS ==================== -->
+    <section id="aktiviti" class="py-16 sm:py-24 bg-fuchsia-50/70 border-t border-pink-200/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-10 gap-4">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-jpkkpink-600 bg-pink-100 px-3.5 py-1.5 rounded-full">Takwim & Berita</span>
+                    <h2 class="mt-3 font-poster text-2xl sm:text-4xl font-extrabold text-jpkkpurple-950 uppercase">Aktiviti & Program Terkini</h2>
+                </div>
+                <span class="text-sm text-slate-500 font-medium">Anjuran JPKK PTSS dengan kerjasama Unit Pengurusan Kolej Kediaman</span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-7 mb-20">
+                <!-- Event 1 -->
+                <article class="bg-white rounded-3xl overflow-hidden shadow-sm border border-pink-100 hover:shadow-lg transition flex flex-col">
+                    <div class="h-44 poster-purple-bg p-6 flex flex-col justify-between text-white">
+                        <div class="flex justify-between items-center">
+                            <span class="px-3 py-1 rounded-full bg-jpkkpink-500 text-white text-xs font-bold">Kerohanian</span>
+                            <span class="text-xs font-medium bg-white/15 px-2.5 py-1 rounded-lg">Setiap Khamis</span>
+                        </div>
+                        <div>
+                            <i class="fa-solid fa-mosque text-3xl text-jpkkpink-300 mb-2"></i>
+                            <h3 class="font-heading font-bold text-lg leading-snug">Majlis Bacaan Yasin & Tazkirah Perdana</h3>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Program mingguan di Pusat Islam / Surau Kolej Kediaman PTSS bagi mengimarahkan penghayatan rohani dan mengeratkan ukhuwah antara penghuni serta warden.
+                        </p>
+                        <div class="mt-5 pt-4 border-t border-pink-50 flex items-center justify-between text-xs text-slate-500 font-medium">
+                            <span><i class="fa-solid fa-location-dot text-jpkkpurple-700 mr-1"></i> Pusat Islam PTSS</span>
+                            <span>7:30 Malam</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Event 2 -->
+                <article class="bg-white rounded-3xl overflow-hidden shadow-sm border border-pink-100 hover:shadow-lg transition flex flex-col">
+                    <div class="h-44 bg-gradient-to-tr from-jpkkpink-600 via-fuchsia-600 to-purple-700 p-6 flex flex-col justify-between text-white">
+                        <div class="flex justify-between items-center">
+                            <span class="px-3 py-1 rounded-full bg-jpkkpurple-950 text-jpkkpink-200 text-xs font-bold">Sukan & Kebajikan</span>
+                            <span class="text-xs font-bold bg-white/20 px-2.5 py-1 rounded-lg">Bulan Ini</span>
+                        </div>
+                        <div>
+                            <i class="fa-solid fa-trophy text-3xl text-pink-200 mb-2"></i>
+                            <h3 class="font-heading font-bold text-lg leading-snug">Kejohanan Sukan Antara Blok (SUKAB)</h3>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Pertandingan futsal, bola jaring, badminton dan e-sukan antara 9 blok kediaman bagi mencungkil bakat sukan dan memupuk semangat berpasukan.
+                        </p>
+                        <div class="mt-5 pt-4 border-t border-pink-50 flex items-center justify-between text-xs text-slate-500 font-medium">
+                            <span><i class="fa-solid fa-location-dot text-jpkkpurple-700 mr-1"></i> Gelanggang Kamsis</span>
+                            <span>Sabtu & Ahad</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Event 3 -->
+                <article class="bg-white rounded-3xl overflow-hidden shadow-sm border border-pink-100 hover:shadow-lg transition flex flex-col">
+                    <div class="h-44 bg-gradient-to-tr from-jpkkpurple-950 to-purple-700 p-6 flex flex-col justify-between text-white">
+                        <div class="flex justify-between items-center">
+                            <span class="px-3 py-1 rounded-full bg-jpkkpink-400 text-jpkkpurple-950 text-xs font-bold">Keselamatan</span>
+                            <span class="text-xs font-medium bg-white/15 px-2.5 py-1 rounded-lg">Berkala</span>
+                        </div>
+                        <div>
+                            <i class="fa-solid fa-fire-extinguisher text-3xl text-jpkkpink-300 mb-2"></i>
+                            <h3 class="font-heading font-bold text-lg leading-snug">Latihan Kebakaran & Gotong-Royong Perdana</h3>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Simulasi pengungsian bangunan dengan kerjasama Bomba serta aktiviti keceriaan aras bagi memastikan tahap keselamatan dan kebersihan optimum.
+                        </p>
+                        <div class="mt-5 pt-4 border-t border-pink-50 flex items-center justify-between text-xs text-slate-500 font-medium">
+                            <span><i class="fa-solid fa-location-dot text-jpkkpurple-700 mr-1"></i> Semua 9 Blok</span>
+                            <span>8:30 Pagi</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Peraturan Ringkas & Info Kamsis -->
+            <div id="info-kamsis" class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- Peraturan Ringkas -->
+                <div class="bg-white rounded-3xl p-7 sm:p-8 shadow-sm border border-pink-100">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-11 h-11 rounded-xl bg-jpkkpurple-100 text-jpkkpurple-800 flex items-center justify-center text-lg">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-heading text-xl font-bold text-jpkkpurple-950">Peraturan Ringkas Kamsis</h3>
+                            <p class="text-xs text-slate-500">Panduan tatatertib wajib dipatuhi oleh semua penghuni PTSS</p>
+                        </div>
+                    </div>
+
+                    <div class="space-y-4 text-sm">
+                        <div class="p-4 rounded-2xl bg-fuchsia-50/60 border border-pink-100 flex items-start gap-3">
+                            <i class="fa-solid fa-clock text-jpkkpurple-700 mt-1"></i>
+                            <div>
+                                <h4 class="font-bold text-jpkkpurple-950">Waktu Keluar / Masuk (Outing & Bermalam)</h4>
+                                <p class="text-slate-600 mt-0.5">Pintu pagar utama ditutup tepat jam <strong>11:00 Malam</strong> (Hari Kuliah) dan <strong>12:00 Tengah Malam</strong> (Hujung Minggu). Permohonan pulang bermalam wajib melalui sistem e-Kamsis / SPMP.</p>
+                            </div>
+                        </div>
+
+                        <div class="p-4 rounded-2xl bg-fuchsia-50/60 border border-pink-100 flex items-start gap-3">
+                            <i class="fa-solid fa-plug-circle-exclamation text-jpkkpink-600 mt-1"></i>
+                            <div>
+                                <h4 class="font-bold text-jpkkpurple-950">Penggunaan Peralatan Elektrik</h4>
+                                <p class="text-slate-600 mt-0.5">Hanya peralatan elektrik berdaftar dan diluluskan sahaja dibenarkan. Peralatan berkuasa tinggi seperti pemanas air/dapur elektrik dilarang sama sekali di dalam bilik.</p>
+                            </div>
+                        </div>
+
+                        <div class="p-4 rounded-2xl bg-fuchsia-50/60 border border-pink-100 flex items-start gap-3">
+                            <i class="fa-solid fa-id-card text-jpkkpurple-700 mt-1"></i>
+                            <div>
+                                <h4 class="font-bold text-jpkkpurple-950">Kad Matrik & Etika Pemakaian</h4>
+                                <p class="text-slate-600 mt-0.5">Pelajar wajib mempamerkan Kad Matrik dan berpakaian kemas serta sopan ketika berurusan di Pejabat Kamsis, kafeteria dan kawasan umum.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Talian Penting & Kecemasan -->
+                <div class="bg-white rounded-3xl p-7 sm:p-8 shadow-sm border border-pink-100 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-6">
+                            <div class="w-11 h-11 rounded-xl bg-red-100 text-red-600 flex items-center justify-center text-lg">
+                                <i class="fa-solid fa-phone-volume"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-heading text-xl font-bold text-jpkkpurple-950">Talian Penting & Kecemasan</h3>
+                                <p class="text-xs text-slate-500">Hubungi segera sekiranya berlaku kecemasan atau kerosakan kritikal</p>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="p-4 rounded-2xl border border-pink-100 hover:border-jpkkpurple-600 transition">
+                                <span class="text-xs font-bold uppercase text-jpkkpurple-800">Pos Kawalan Keselamatan</span>
+                                <p class="text-lg font-extrabold text-jpkkpurple-950 mt-1">04-988 6200</p>
+                                <span class="text-xs text-slate-500">Beroperasi 24 Jam</span>
+                            </div>
+                            <div class="p-4 rounded-2xl border border-pink-100 hover:border-jpkkpurple-600 transition">
+                                <span class="text-xs font-bold uppercase text-jpkkpink-600">Pejabat Pengurusan Kamsis</span>
+                                <p class="text-lg font-extrabold text-jpkkpurple-950 mt-1">04-988 6215</p>
+                                <span class="text-xs text-slate-500">8:00 Pagi – 5:00 Petang</span>
+                            </div>
+                            <div class="p-4 rounded-2xl border border-pink-100 hover:border-jpkkpurple-600 transition">
+                                <span class="text-xs font-bold uppercase text-purple-700">Unit Kesihatan Pelajar</span>
+                                <p class="text-lg font-extrabold text-jpkkpurple-950 mt-1">04-988 6220</p>
+                                <span class="text-xs text-slate-500">Kecemasan Kesihatan</span>
+                            </div>
+                            <div class="p-4 rounded-2xl border border-red-200 bg-red-50/50">
+                                <span class="text-xs font-bold uppercase text-red-600">Talian Kecemasan Negara</span>
+                                <p class="text-lg font-extrabold text-red-700 mt-1">999 (MERS 999)</p>
+                                <span class="text-xs text-slate-500">Polis / Ambulans / Bomba</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 p-4 rounded-2xl bg-pink-50 border border-pink-200 text-xs text-jpkkpurple-900 flex items-center gap-3">
+                        <i class="fa-solid fa-lightbulb text-jpkkpink-600 text-base shrink-0"></i>
+                        <span>Untuk kerosakan bukan kecemasan (lampu terbakar, kipas, kunci pintu), sila gunakan <strong>Borang Aduan Pelajar</strong> di bawah.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 7. BORANG ADUAN & CADANGAN PELAJAR ==================== -->
+    <section id="aduan" class="py-16 sm:py-24 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-white rounded-3xl shadow-xl border border-pink-200/70 overflow-hidden">
+            <div class="poster-purple-bg p-8 sm:p-10 text-white border-b-2 border-jpkkpink-500">
+                <span class="px-3 py-1 rounded-full bg-jpkkpink-500 text-white text-xs font-extrabold uppercase tracking-wider">Suara Penghuni PTSS</span>
+                <h2 class="mt-3 font-poster text-2xl sm:text-3xl font-extrabold uppercase">Borang Aduan Kerosakan & Cadangan</h2>
+                <p class="mt-2 text-sm text-pink-100 max-w-2xl">
+                    Maklum balas anda amat dihargai. Setiap laporan akan direkodkan oleh Exco Kebajikan & Disiplin JPKK PTSS untuk tindakan susulan bersama pihak pengurusan.
+                </p>
+            </div>
+
+            <form id="aduanForm" onsubmit="handleAduanSubmit(event)" class="p-8 sm:p-10 space-y-6">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div>
+                        <label for="namaPengadu" class="block text-sm font-semibold text-slate-700 mb-2">Nama Penuh Pelajar <span class="text-red-500">*</span></label>
+                        <input type="text" id="namaPengadu" required placeholder="Contoh: Muhammad Amirul bin Azlan" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-jpkkpink-500 focus:border-jpkkpink-500 outline-none text-sm transition">
+                    </div>
+                    <div>
+                        <label for="noMatrik" class="block text-sm font-semibold text-slate-700 mb-2">No. Pendaftaran / Matrik <span class="text-red-500">*</span></label>
+                        <input type="text" id="noMatrik" required placeholder="Contoh: 18DDT26F1024" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-jpkkpink-500 focus:border-jpkkpink-500 outline-none text-sm transition uppercase">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                    <div>
+                        <label for="blokBilik" class="block text-sm font-semibold text-slate-700 mb-2">Pilihan Blok Kediaman <span class="text-red-500">*</span></label>
+                        <select id="blokBilik" required class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-jpkkpink-500 focus:border-jpkkpink-500 outline-none text-sm bg-white transition">
+                            <option value="" disabled selected>-- Pilih Blok --</option>
+                            <optgroup label="Blok Siswa (Boys)">
+                                <option value="Blok B7 (Siswa)">Blok B7 (Siswa)</option>
+                                <option value="Blok A3 (Siswa)">Blok A3 (Siswa)</option>
+                                <option value="Blok A4 (Siswa)">Blok A4 (Siswa)</option>
+                                <option value="Blok A5 (Siswa)">Blok A5 (Siswa)</option>
+                            </optgroup>
+                            <optgroup label="Blok Siswi (Girls)">
+                                <option value="Blok B1 (Siswi)">Blok B1 (Siswi)</option>
+                                <option value="Blok B2 (Siswi)">Blok B2 (Siswi)</option>
+                                <option value="Blok B3 (Siswi)">Blok B3 (Siswi)</option>
+                                <option value="Blok B4 (Siswi)">Blok B4 (Siswi)</option>
+                                <option value="Blok B5 (Siswi)">Blok B5 (Siswi)</option>
+                            </optgroup>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="noBilik" class="block text-sm font-semibold text-slate-700 mb-2">No. Bilik / Aras <span class="text-red-500">*</span></label>
+                        <input type="text" id="noBilik" required placeholder="Contoh: Aras 2 - Bilik 204" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-jpkkpink-500 focus:border-jpkkpink-500 outline-none text-sm transition">
+                    </div>
+                    <div>
+                        <label for="kategoriAduan" class="block text-sm font-semibold text-slate-700 mb-2">Kategori <span class="text-red-500">*</span></label>
+                        <select id="kategoriAduan" required class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-jpkkpink-500 focus:border-jpkkpink-500 outline-none text-sm bg-white transition">
+                            <option value="Kerosakan Elektrik / Lampu / Kipas">Kerosakan Elektrik / Lampu / Kipas</option>
+                            <option value="Kerosakan Paip / Tandas / Air">Kerosakan Paip / Tandas / Air</option>
+                            <option value="Perabot / Pintu / Tingkap">Perabot / Pintu / Tingkap</option>
+                            <option value="Kebersihan & Keselamatan">Kebersihan & Keselamatan</option>
+                            <option value="Cadangan Program / Penambahbaikan">Cadangan Program / Penambahbaikan</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div>
+                    <label for="noTelefon" class="block text-sm font-semibold text-slate-700 mb-2">No. Telefon (WhatsApp) <span class="text-red-500">*</span></label>
+                    <input type="tel" id="noTelefon" required placeholder="Contoh: 012-3456789" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-jpkkpink-500 focus:border-jpkkpink-500 outline-none text-sm transition">
+                </div>
+
+                <div>
+                    <label for="butiranAduan" class="block text-sm font-semibold text-slate-700 mb-2">Butiran Terperinci Aduan / Cadangan <span class="text-red-500">*</span></label>
+                    <textarea id="butiranAduan" rows="4" required placeholder="Nyatakan lokasi spesifik dan maklumat kerosakan atau cadangan anda..." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-jpkkpink-500 focus:border-jpkkpink-500 outline-none text-sm transition"></textarea>
+                </div>
+
+                <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
+                    <p class="text-xs text-slate-500">
+                        <i class="fa-solid fa-lock text-jpkkpurple-700 mr-1"></i> Maklumat pengadu dirahsiakan dan hanya digunakan untuk tujuan tindakan rasmi.
+                    </p>
+                    <button type="submit" class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-gradient-to-r from-jpkkpurple-800 to-jpkkpink-600 hover:from-jpkkpurple-700 hover:to-jpkkpink-500 text-white font-bold text-sm shadow-lg transition flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-paper-plane text-pink-200"></i> Hantar Laporan Rasmi
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-jpkkpurple-950 text-pink-100 border-t-4 border-jpkkpink-500">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <!-- Official Institutional Badges Strip -->
+            <div class="bg-white rounded-2xl p-4 sm:p-5 mb-10 flex flex-wrap items-center justify-center sm:justify-between gap-4 shadow-md text-slate-900">
+                <div class="flex items-center gap-3">
+                    <span class="px-3 py-1 rounded-lg bg-jpkkpurple-900 text-jpkkpink-300 font-extrabold text-xs tracking-wider uppercase">MALAYSIA MADANI</span>
+                    <span class="px-3 py-1 rounded-lg bg-pink-50 text-jpkkpurple-950 font-bold text-xs">https://ptss.mypolycc.edu.my/</span>
+                </div>
+                <div class="flex items-center gap-3">
+                    <span class="px-3 py-1 rounded-lg bg-jpkkpink-600 text-white font-extrabold text-xs tracking-wider uppercase">POLYCC • TVET For All</span>
+                    <span class="px-3 py-1 rounded-lg bg-jpkkpurple-100 text-jpkkpurple-950 font-extrabold text-xs">JPKK PTSS 2026/2027</span>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <div>
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-jpkkpink-400 to-jpkkpink-600 text-white flex items-center justify-center font-extrabold text-lg">
+                            <i class="fa-solid fa-house-chimney"></i>
+                        </div>
+                        <div>
+                            <span class="font-heading font-extrabold text-white text-lg block leading-none">JPKK PTSS</span>
+                            <span class="text-[11px] text-jpkkpink-300 uppercase tracking-wider">Sesi : I 2026 / 2027</span>
+                        </div>
+                    </div>
+                    <p class="mt-4 text-xs text-pink-100/80 leading-relaxed">
+                        Portal rasmi Jawatankuasa Pelajar Kolej Kediaman, Politeknik Tuanku Syed Sirajuddin. Dibangunkan untuk memudahkan penyampaian maklumat organisasi, barisan ketua blok, warden, serta perkhidmatan kebajikan penghuni.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="font-heading font-bold text-white text-sm uppercase tracking-wider mb-4">Pautan Pantas</h4>
+                    <ul class="space-y-2 text-xs">
+                        <li><a href="#carta-jpkk" class="hover:text-jpkkpink-300 transition">Carta Organisasi JPKK (Sesi I 2026/2027)</a></li>
+                        <li><a href="#ketua-blok" class="hover:text-jpkkpink-300 transition">Carta Organisasi Ketua Blok (9 Blok)</a></li>
+                        <li><a href="#carta-warden" class="hover:text-jpkkpink-300 transition">Carta Organisasi Warden</a></li>
+                        <li><a href="#tentang" class="hover:text-jpkkpink-300 transition">Tentang JPKK, Visi & Misi</a></li>
+                        <li><a href="#aduan" class="hover:text-jpkkpink-300 transition">Borang Aduan Pelajar</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-heading font-bold text-white text-sm uppercase tracking-wider mb-4">Lokasi & Media Sosial</h4>
+                    <p class="text-xs text-pink-100/80 flex items-start gap-2">
+                        <i class="fa-solid fa-location-dot text-jpkkpink-400 mt-0.5"></i>
+                        <span>Bilik Gerakan JPKK, Kolej Kediaman (KAMSIS), Politeknik Tuanku Syed Sirajuddin, Pauh Putra, 02600 Arau, Perlis.</span>
+                    </p>
+                    <div class="mt-4 flex items-center gap-3">
+                        <a href="#utama" aria-label="Facebook" class="w-9 h-9 rounded-lg bg-white/10 hover:bg-jpkkpink-500 hover:text-white flex items-center justify-center transition">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="#utama" aria-label="Instagram" class="w-9 h-9 rounded-lg bg-white/10 hover:bg-jpkkpink-500 hover:text-white flex items-center justify-center transition">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="#utama" aria-label="YouTube" class="w-9 h-9 rounded-lg bg-white/10 hover:bg-jpkkpink-500 hover:text-white flex items-center justify-center transition">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+                        <a href="#utama" aria-label="TikTok" class="w-9 h-9 rounded-lg bg-white/10 hover:bg-jpkkpink-500 hover:text-white flex items-center justify-center transition">
+                            <i class="fa-brands fa-tiktok"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-10 pt-6 border-t border-jpkkpurple-800 flex flex-col sm:flex-row items-center justify-between text-xs text-pink-200/70 gap-4">
+                <p>&copy; 2026 Jawatankuasa Pelajar Kolej Kediaman (JPKK) — Politeknik Tuanku Syed Sirajuddin. Hak Cipta Terpelihara.</p>
+                <button onclick="resetDefaultData()" class="text-pink-200/70 hover:text-jpkkpink-300 underline transition">Reset ke Data Asal Poster</button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== MODAL: SUNTING AHLI JPKK / KETUA BLOK / WARDEN ==================== -->
+    <div id="editModal" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-7 shadow-2xl border-2 border-jpkkpink-500">
+            <div class="flex items-center justify-between pb-4 border-b border-slate-100">
+                <h3 class="font-heading font-bold text-lg text-jpkkpurple-950" id="modalTitle">Kemaskini Maklumat & Foto</h3>
+                <button onclick="closeEditModal()" class="w-8 h-8 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100 flex items-center justify-center">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <form id="memberEditForm" onsubmit="saveMemberChanges(event)" class="mt-5 space-y-4">
+                <input type="hidden" id="editGroup">
+                <input type="hidden" id="editId">
+
+                <!-- Photo Upload Preview -->
+                <div class="flex flex-col items-center">
+                    <div class="relative w-28 h-28 rounded-2xl overflow-hidden bg-jpkkpurple-900 border-2 border-jpkkpink-500 shadow-md flex items-center justify-center">
+                        <img id="modalPhotoPreview" src="" alt="Pratonton Foto" class="w-full h-full object-cover object-top hidden">
+                        <i id="modalDefaultIcon" class="fa-solid fa-user-tie text-4xl text-jpkkpink-300"></i>
+                    </div>
+                    <div class="mt-3 flex items-center gap-2">
+                        <label for="photoInput" class="cursor-pointer px-4 py-1.5 rounded-full bg-jpkkpurple-50 hover:bg-jpkkpurple-100 text-jpkkpurple-900 text-xs font-bold border border-jpkkpurple-600/30 transition">
+                            <i class="fa-solid fa-upload mr-1"></i> Muat Naik Foto
+                        </label>
+                        <button type="button" id="removePhotoBtn" onclick="clearModalPhoto()" class="hidden px-3 py-1.5 rounded-full bg-red-50 hover:bg-red-100 text-red-700 text-xs font-bold border border-red-200 transition">
+                            Buang Foto
+                        </button>
+                    </div>
+                    <input type="file" id="photoInput" accept="image/*" onchange="handlePhotoUpload(event)" class="hidden">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold uppercase text-slate-500 mb-1">Jawatan / Portfolio</label>
+                    <input type="text" id="editRole" readonly class="w-full px-3.5 py-2.5 rounded-xl bg-slate-100 text-slate-700 text-sm font-bold border border-slate-200 cursor-not-allowed uppercase">
+                </div>
+
+                <div>
+                    <label for="editName" class="block text-xs font-bold uppercase text-slate-700 mb-1">Nama Penuh (Huruf Besar)</label>
+                    <input type="text" id="editName" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-jpkkpink-500 outline-none text-sm uppercase font-semibold">
+                </div>
+
+                <div>
+                    <label for="editSubtitle" id="editSubtitleLabel" class="block text-xs font-bold uppercase text-slate-700 mb-1">Keterangan / Jabatan / Blok</label>
+                    <input type="text" id="editSubtitle" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-jpkkpink-500 outline-none text-sm">
+                </div>
+
+                <div class="pt-3 flex items-center justify-end gap-2">
+                    <button type="button" onclick="closeEditModal()" class="px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-600 hover:bg-slate-100 transition">Batal</button>
+                    <button type="submit" class="px-5 py-2.5 rounded-xl text-sm font-bold bg-gradient-to-r from-jpkkpurple-800 to-jpkkpink-600 hover:from-jpkkpurple-700 hover:to-jpkkpink-500 text-white shadow-md transition">Simpan Perubahan</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- ==================== NOTIFICATION TOAST ==================== -->
+    <div id="toastNotification" class="fixed bottom-5 right-5 z-50 transform translate-y-24 opacity-0 transition-all duration-300 max-w-sm bg-jpkkpurple-950 text-white px-5 py-4 rounded-2xl shadow-2xl border border-jpkkpink-400 flex items-start gap-3">
+        <div class="w-8 h-8 rounded-full bg-jpkkpink-500 text-white flex items-center justify-center shrink-0 mt-0.5">
+            <i class="fa-solid fa-check font-bold"></i>
+        </div>
+        <div>
+            <h5 class="font-bold text-sm text-jpkkpink-300" id="toastTitle">Berjaya!</h5>
+            <p class="text-xs text-pink-100 mt-0.5" id="toastMessage">Tindakan anda telah direkodkan.</p>
+        </div>
+    </div>
+
+    <!-- ==================== JAVASCRIPT LOGIC ==================== -->
+    <script>
+        // Exact Official JPKK PTSS Sesi I 2026/2027 Data
+        const defaultJpkkData = [
+            // ROW 1: Timbalan Pengerusi 1 (Left), PENGERUSI (Elevated Center), Timbalan Pengerusi 2 (Right)
+            {
+                id: 'tp1',
+                row: 1,
+                elevated: false,
+                gender: 'female',
+                role: 'TIMBALAN PENGERUSI 1',
+                name: 'NOR SYARMIELA BINTI MOHD AZMI',
+                subtitle: 'JPKK PTSS • Sesi I 2026/2027',
+                photo: ''
+            },
+            {
+                id: 'pengerusi',
+                row: 1,
+                elevated: true,
+                gender: 'male',
+                role: 'PENGERUSI',
+                name: 'AHMAD ZIKRI BIN NOOR HAZIZI',
+                subtitle: 'JPKK PTSS • Sesi I 2026/2027',
+                photo: ''
+            },
+            {
+                id: 'tp2',
+                row: 1,
+                elevated: false,
+                gender: 'male',
+                role: 'TIMBALAN PENGERUSI 2',
+                name: 'MUHAMMAD ANNIQ DANNIEL BIN MOHD AZNI',
+                subtitle: 'JPKK PTSS • Sesi I 2026/2027',
+                photo: ''
+            },
+            // ROW 2: Bendahari (Left), SETIAUSAHA AGONG (Elevated Center), Setiausaha Kerja (Right)
+            {
+                id: 'bendahari',
+                row: 2,
+                elevated: false,
+                gender: 'male',
+                role: 'BENDAHARI',
+                name: 'SYAFIQ ZAKI BIN ABDUL RAZZAQ',
+                subtitle: 'JPKK PTSS • Sesi I 2026/2027',
+                photo: ''
+            },
+            {
+                id: 'su-agung',
+                row: 2,
+                elevated: true,
+                gender: 'female-nonhijab',
+                role: 'SETIAUSAHA AGONG',
+                name: 'LALITA KAEWPRADAP A/P SOMMAAT',
+                subtitle: 'JPKK PTSS • Sesi I 2026/2027',
+                photo: ''
+            },
+            {
+                id: 'su-kerja',
+                row: 2,
+                elevated: false,
+                gender: 'female',
+                role: 'SETIAUSAHA KERJA',
+                name: 'NUR ANIYA BINTI JISNI',
+                subtitle: 'JPKK PTSS • Sesi I 2026/2027',
+                photo: ''
+            },
+            // ROW 3: Exco Kerohanian, Exco Kebajikan, Exco Disiplin, Exco Multimedia
+            {
+                id: 'exco-kerohanian',
+                row: 3,
+                elevated: false,
+                gender: 'male',
+                role: 'EXCO KEROHANIAN',
+                name: 'MUHAMMAD AKID HFIY BIN MOHD AZEHAR',
+                subtitle: 'JPKK PTSS • Sesi I 2026/2027',
+                photo: ''
+            },
+            {
+                id: 'exco-kebajikan',
+                row: 3,
+                elevated: false,
+                gender: 'male',
+                role: 'EXCO KEBAJIKAN',
+                name: 'MUHAMMAD LUKMAN HAKIM BIN MOHD NIZAM',
+                subtitle: 'JPKK PTSS • Sesi I 2026/2027',
+                photo: ''
+            },
+            {
+                id: 'exco-disiplin',
+                row: 3,
+                elevated: false,
+                gender: 'male',
+                role: 'EXCO DISIPLIN',
+                name: 'IRFAN HAKIMI BIN NOR SHELYZAM',
+                subtitle: 'JPKK PTSS • Sesi I 2026/2027',
+                photo: ''
+            },
+            {
+                id: 'exco-multimedia',
+                row: 3,
+                elevated: false,
+                gender: 'female',
+                role: 'EXCO MULTIMEDIA',
+                name: 'NUR ARINA SYASYA BINTI ABDULLAH',
+                subtitle: 'JPKK PTSS • Sesi I 2026/2027',
+                photo: ''
+            }
+        ];
+
+        // Default Data for Ketua Blok (9 Blocks: Boys B7, A3, A4, A5 & Girls B1, B2, B3, B4, B5)
+        const defaultKetuaBlokData = [
+            // Blok Siswa (Boys: B7, A3, A4, A5)
+            {
+                id: 'kb-b7',
+                category: 'siswa',
+                blockCode: 'B7',
+                role: 'KETUA BLOK B7',
+                name: 'KETUA BLOK B7 (SISWA)',
+                subtitle: 'Blok Siswa • Kamsis PTSS',
+                photo: ''
+            },
+            {
+                id: 'kb-a3',
+                category: 'siswa',
+                blockCode: 'A3',
+                role: 'KETUA BLOK A3',
+                name: 'KETUA BLOK A3 (SISWA)',
+                subtitle: 'Blok Siswa • Kamsis PTSS',
+                photo: ''
+            },
+            {
+                id: 'kb-a4',
+                category: 'siswa',
+                blockCode: 'A4',
+                role: 'KETUA BLOK A4',
+                name: 'KETUA BLOK A4 (SISWA)',
+                subtitle: 'Blok Siswa • Kamsis PTSS',
+                photo: ''
+            },
+            {
+                id: 'kb-a5',
+                category: 'siswa',
+                blockCode: 'A5',
+                role: 'KETUA BLOK A5',
+                name: 'KETUA BLOK A5 (SISWA)',
+                subtitle: 'Blok Siswa • Kamsis PTSS',
+                photo: ''
+            },
+            // Blok Siswi (Girls: B1, B2, B3, B4, B5)
+            {
+                id: 'kb-b1',
+                category: 'siswi',
+                blockCode: 'B1',
+                role: 'KETUA BLOK B1',
+                name: 'KETUA BLOK B1 (SISWI)',
+                subtitle: 'Blok Siswi • Kamsis PTSS',
+                photo: ''
+            },
+            {
+                id: 'kb-b2',
+                category: 'siswi',
+                blockCode: 'B2',
+                role: 'KETUA BLOK B2',
+                name: 'KETUA BLOK B2 (SISWI)',
+                subtitle: 'Blok Siswi • Kamsis PTSS',
+                photo: ''
+            },
+            {
+                id: 'kb-b3',
+                category: 'siswi',
+                blockCode: 'B3',
+                role: 'KETUA BLOK B3',
+                name: 'KETUA BLOK B3 (SISWI)',
+                subtitle: 'Blok Siswi • Kamsis PTSS',
+                photo: ''
+            },
+            {
+                id: 'kb-b4',
+                category: 'siswi',
+                blockCode: 'B4',
+                role: 'KETUA BLOK B4',
+                name: 'KETUA BLOK B4 (SISWI)',
+                subtitle: 'Blok Siswi • Kamsis PTSS',
+                photo: ''
+            },
+            {
+                id: 'kb-b5',
+                category: 'siswi',
+                blockCode: 'B5',
+                role: 'KETUA BLOK B5',
+                name: 'KETUA BLOK B5 (SISWI)',
+                subtitle: 'Blok Siswi • Kamsis PTSS',
+                photo: ''
+            }
+        ];
+
+        // Default Data for Warden Organization Chart
+        const defaultWardenData = [
+            {
+                id: 'ketua-warden',
+                isHead: true,
+                role: 'KETUA WARDEN KOLEJ KEDIAMAN',
+                name: 'KETUA WARDEN KAMSIS PTSS',
+                subtitle: 'Pejabat Pengurusan Kamsis PTSS',
+                phone: '04-988 6215',
+                photo: ''
+            },
+            {
+                id: 'warden-1',
+                isHead: false,
+                role: 'WARDEN BLOK B7 & A3 (SISWA)',
+                name: 'WARDEN ZON SISWA 1',
+                subtitle: 'Penyelia Blok B7 & A3',
+                phone: '04-988 6216',
+                photo: ''
+            },
+            {
+                id: 'warden-2',
+                isHead: false,
+                role: 'WARDEN BLOK A4 & A5 (SISWA)',
+                name: 'WARDEN ZON SISWA 2',
+                subtitle: 'Penyelia Blok A4 & A5',
+                phone: '04-988 6217',
+                photo: ''
+            },
+            {
+                id: 'warden-3',
+                isHead: false,
+                role: 'WARDEN BLOK B1, B2 & B3 (SISWI)',
+                name: 'WARDEN ZON SISWI 1',
+                subtitle: 'Penyelia Blok B1, B2 & B3',
+                phone: '04-988 6218',
+                photo: ''
+            },
+            {
+                id: 'warden-4',
+                isHead: false,
+                role: 'WARDEN BLOK B4 & B5 (SISWI)',
+                name: 'WARDEN ZON SISWI 2',
+                subtitle: 'Penyelia Blok B4 & B5',
+                phone: '04-988 6219',
+                photo: ''
+            }
+        ];
+
+        // Storage keys versioned for Purple-Pink theme update
+        const STORAGE_KEYS = {
+            jpkk: 'jpkk_ptss_2026_members_purple_v1',
+            ketuaBlok: 'jpkk_ptss_2026_ketua_blok_purple_v1',
+            warden: 'jpkk_ptss_2026_wardens_purple_v1'
+        };
+
+        let jpkkMembers = [];
+        let ketuaBlokMembers = [];
+        let wardenMembers = [];
+        let isEditMode = false;
+        let tempUploadedPhoto = '';
+
+        // Generate Formal Blazer Vector Avatar matched to Purple-Pink JPKK theme
+        function getFormalBlazerSVG(gender = 'male') {
+            if (gender === 'female') {
+                // Female with dark plum/purple hijab & black formal blazer
+                return `
+                    <svg viewBox="0 0 200 210" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <radialGradient id="bgGradF" cx="50%" cy="40%" r="60%">
+                                <stop offset="0%" stop-color="#db2777" stop-opacity="0.35"/>
+                                <stop offset="100%" stop-color="#3b0764" stop-opacity="0"/>
+                            </radialGradient>
+                        </defs>
+                        <rect width="200" height="210" fill="url(#bgGradF)"/>
+                        <!-- Hijab outer drape -->
+                        <path d="M56 85 C56 42, 144 42, 144 85 L152 155 L48 155 Z" fill="#581c87"/>
+                        <!-- Face -->
+                        <ellipse cx="100" cy="84" rx="26" ry="32" fill="#f3c6a5"/>
+                        <!-- Hijab inner framing -->
+                        <path d="M72 78 C72 48, 128 48, 128 78 C128 102, 115 117, 100 117 C85 117, 72 102, 72 78 Z" fill="none" stroke="#86198f" stroke-width="6"/>
+                        <!-- Black Formal Blazer -->
+                        <path d="M28 210 C32 154, 62 140, 100 140 C138 140, 168 154, 172 210 Z" fill="#111827"/>
+                        <!-- Blazer Lapels -->
+                        <polygon points="82,140 100,185 90,140" fill="#1f2937"/>
+                        <polygon points="118,140 100,185 110,140" fill="#1f2937"/>
+                        <!-- Hijab front fold -->
+                        <path d="M74 114 Q100 142 126 114 L120 158 Q100 168 80 158 Z" fill="#6b21a8"/>
+                    </svg>
+                `;
+            } else if (gender === 'female-nonhijab') {
+                // Female formal bun hairstyle + white shirt + magenta tie + black blazer
+                return `
+                    <svg viewBox="0 0 200 210" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Hair Bun -->
+                        <circle cx="100" cy="40" r="18" fill="#1c1917"/>
+                        <path d="M70 76 C70 44, 130 44, 130 76 L130 98 L70 98 Z" fill="#1c1917"/>
+                        <!-- Neck -->
+                        <rect x="89" y="108" width="22" height="28" rx="6" fill="#e8b896"/>
+                        <!-- Face -->
+                        <ellipse cx="100" cy="82" rx="26" ry="31" fill="#f5ccb0"/>
+                        <!-- White Collared Shirt -->
+                        <polygon points="75,134 125,134 134,210 66,210" fill="#f8fafc"/>
+                        <!-- Magenta-Purple Tie -->
+                        <polygon points="96,136 104,136 108,195 100,206 92,195" fill="#86198f"/>
+                        <!-- Black Formal Blazer -->
+                        <path d="M26 210 C30 152, 60 134, 84 134 L100,188 L116,134 C140 134, 170 152, 174 210 Z" fill="#111827"/>
+                        <polygon points="82,134 100,188 74,165" fill="#1f2937"/>
+                        <polygon points="118,134 100,188 126,165" fill="#1f2937"/>
+                    </svg>
+                `;
+            }
+            // Male with neat hair, white shirt, purple-magenta tie & black formal blazer
+            return `
+                <svg viewBox="0 0 200 210" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Hair -->
+                    <path d="M71 74 C70 40, 130 40, 129 74 C126 58, 74 58, 71 74 Z" fill="#18181b"/>
+                    <!-- Neck -->
+                    <rect x="88" y="108" width="24" height="30" rx="6" fill="#dfb08c"/>
+                    <!-- Face -->
+                    <ellipse cx="100" cy="82" rx="27" ry="32" fill="#ecc09e"/>
+                    <!-- White Formal Shirt -->
+                    <polygon points="72,134 128,134 138,210 62,210" fill="#ffffff"/>
+                    <!-- Shirt Collar -->
+                    <polygon points="84,134 100,148 92,154 78,138" fill="#e2e8f0"/>
+                    <polygon points="116,134 100,148 108,154 122,138" fill="#e2e8f0"/>
+                    <!-- Purple-Magenta Tie -->
+                    <polygon points="95,144 105,144 109,200 100,210 91,200" fill="#86198f"/>
+                    <!-- Black Formal Suit Blazer -->
+                    <path d="M22 210 C26 150, 56 134, 82 134 L100,192 L118,134 C144 134, 174 150, 178 210 Z" fill="#0f172a"/>
+                    <!-- Blazer Lapels -->
+                    <polygon points="80,134 100,192 70,166" fill="#1e293b"/>
+                    <polygon points="120,134 100,192 130,166" fill="#1e293b"/>
+                </svg>
+            `;
+        }
+
+        // Initialize Data from localStorage or defaults
+        function initData() {
+            try {
+                const savedJpkk = localStorage.getItem(STORAGE_KEYS.jpkk);
+                const savedKetuaBlok = localStorage.getItem(STORAGE_KEYS.ketuaBlok);
+                const savedWarden = localStorage.getItem(STORAGE_KEYS.warden);
+                jpkkMembers = savedJpkk ? JSON.parse(savedJpkk) : JSON.parse(JSON.stringify(defaultJpkkData));
+                ketuaBlokMembers = savedKetuaBlok ? JSON.parse(savedKetuaBlok) : JSON.parse(JSON.stringify(defaultKetuaBlokData));
+                wardenMembers = savedWarden ? JSON.parse(savedWarden) : JSON.parse(JSON.stringify(defaultWardenData));
+            } catch (e) {
+                jpkkMembers = JSON.parse(JSON.stringify(defaultJpkkData));
+                ketuaBlokMembers = JSON.parse(JSON.stringify(defaultKetuaBlokData));
+                wardenMembers = JSON.parse(JSON.stringify(defaultWardenData));
+            }
+            renderAllCharts();
+        }
+
+        // Render All Organization Charts
+        function renderAllCharts() {
+            renderJpkkChart();
+            renderKetuaBlokChart();
+            renderWardenChart();
+        }
+
+        // Create HTML for Official Poster JPKK Card
+        function createPosterMemberCardHTML(member) {
+            const elevationClass = member.elevated ? 'md:-translate-y-7' : '';
+            const portraitHeight = member.elevated ? 'h-48 sm:h-52' : 'h-40 sm:h-44';
+
+            const portraitContent = member.photo
+                ? `<img src="${member.photo}" alt="${member.name}" class="w-full h-full object-cover object-top">`
+                : getFormalBlazerSVG(member.gender || 'male');
+
+            return `
+                <div onclick="openEditModal('jpkk', '${member.id}')" 
+                     class="group relative flex flex-col items-center cursor-pointer transition-transform duration-300 hover:-translate-y-2 ${elevationClass}">
+                    
+                    <!-- Edit Badge -->
+                    <div class="absolute top-2 right-4 z-20 ${isEditMode ? 'opacity-100 bg-jpkkpink-500 text-white' : 'opacity-0 group-hover:opacity-100 bg-jpkkpurple-950/90 text-jpkkpink-200 border border-jpkkpink-400/50'} px-2.5 py-1 rounded-full text-[11px] font-bold transition flex items-center gap-1 shadow">
+                        <i class="fa-solid fa-camera"></i> Sunting
+                    </div>
+
+                    <!-- Formal Portrait Container -->
+                    <div class="relative w-40 sm:w-44 ${portraitHeight} flex items-end justify-center overflow-hidden rounded-t-2xl">
+                        ${portraitContent}
+                    </div>
+
+                    <!-- Pink-Magenta Corner-Bracket Nameplate Box -->
+                    <div class="jpkk-nameplate w-full rounded-xl px-3.5 py-3 text-center transition-all group-hover:border-jpkkpink-400">
+                        <div class="text-[11px] sm:text-xs font-extrabold tracking-wider text-jpkkpink-300 uppercase leading-tight">
+                            ${member.role}
+                        </div>
+                        <div class="w-24 h-[1px] bg-jpkkpink-500/40 mx-auto my-1.5"></div>
+                        <h3 class="font-heading font-extrabold text-xs sm:text-[13px] text-white uppercase tracking-wide leading-snug">
+                            ${member.name}
+                        </h3>
+                    </div>
+                </div>
+            `;
+        }
+
+        // Render JPKK 3-Row Exact Poster Layout
+        function renderJpkkChart() {
+            const row1 = document.getElementById('jpkk-row-1');
+            const row2 = document.getElementById('jpkk-row-2');
+            const row3 = document.getElementById('jpkk-row-3');
+
+            row1.innerHTML = jpkkMembers.filter(m => m.row === 1).map(createPosterMemberCardHTML).join('');
+            row2.innerHTML = jpkkMembers.filter(m => m.row === 2).map(createPosterMemberCardHTML).join('');
+            row3.innerHTML = jpkkMembers.filter(m => m.row === 3).map(createPosterMemberCardHTML).join('');
+        }
+
+        // Create HTML for a Ketua Blok Card
+        function createKetuaBlokCardHTML(kb) {
+            const isBoys = kb.category === 'siswa';
+            const genderType = isBoys ? 'male' : 'female';
+
+            const portraitContent = kb.photo
+                ? `<img src="${kb.photo}" alt="${kb.name}" class="w-full h-full object-cover object-top">`
+                : getFormalBlazerSVG(genderType);
+
+            return `
+                <div onclick="openEditModal('ketuablok', '${kb.id}')"
+                     class="group relative flex flex-col items-center cursor-pointer transition-transform duration-300 hover:-translate-y-1.5">
+                    
+                    <!-- Block Code Corner Tag -->
+                    <div class="absolute top-2 left-2 z-20 px-2.5 py-1 rounded-lg bg-gradient-to-r from-jpkkpink-500 to-jpkkpink-600 text-white text-xs font-black shadow">
+                        BLOK ${kb.blockCode}
+                    </div>
+
+                    <!-- Edit Indicator Badge -->
+                    <div class="absolute top-2 right-2 z-20 ${isEditMode ? 'opacity-100 bg-jpkkpink-500 text-white' : 'opacity-0 group-hover:opacity-100 bg-jpkkpurple-950/90 text-jpkkpink-200 border border-jpkkpink-400/50'} px-2 py-1 rounded-full text-[10px] font-bold transition">
+                        <i class="fa-solid fa-camera"></i>
+                    </div>
+
+                    <!-- Formal Portrait -->
+                    <div class="relative w-32 h-36 flex items-end justify-center overflow-hidden rounded-t-2xl">
+                        ${portraitContent}
+                    </div>
+
+                    <!-- Pink-Magenta Corner-Bracket Nameplate -->
+                    <div class="jpkk-nameplate w-full rounded-xl px-3 py-2.5 text-center">
+                        <div class="text-[11px] font-extrabold tracking-wider text-jpkkpink-300 uppercase">
+                            ${kb.role} • ${isBoys ? 'SISWA' : 'SISWI'}
+                        </div>
+                        <div class="w-16 h-[1px] bg-jpkkpink-500/40 mx-auto my-1"></div>
+                        <h4 class="font-heading font-bold text-xs text-white uppercase leading-snug">
+                            ${kb.name}
+                        </h4>
+                        <p class="mt-0.5 text-[11px] text-pink-200/85">
+                            ${kb.subtitle}
+                        </p>
+                    </div>
+                </div>
+            `;
+        }
+
+        // Render Ketua Blok Sections (4 Boys: B7, A3, A4, A5 + 5 Girls: B1, B2, B3, B4, B5)
+        function renderKetuaBlokChart() {
+            const siswaGrid = document.getElementById('ketua-blok-siswa-grid');
+            const siswiGrid = document.getElementById('ketua-blok-siswi-grid');
+
+            siswaGrid.innerHTML = ketuaBlokMembers.filter(kb => kb.category === 'siswa').map(createKetuaBlokCardHTML).join('');
+            siswiGrid.innerHTML = ketuaBlokMembers.filter(kb => kb.category === 'siswi').map(createKetuaBlokCardHTML).join('');
+        }
+
+        // Filter Ketua Blok Categories
+        function filterKetuaBlok(filter) {
+            const secSiswa = document.getElementById('section-blok-siswa');
+            const secSiswi = document.getElementById('section-blok-siswi');
+            const btnAll = document.getElementById('filter-btn-all');
+            const btnSiswa = document.getElementById('filter-btn-siswa');
+            const btnSiswi = document.getElementById('filter-btn-siswi');
+
+            [btnAll, btnSiswa, btnSiswi].forEach(btn => {
+                btn.classList.remove('bg-jpkkpurple-800', 'text-jpkkpink-200', 'shadow-sm');
+                btn.classList.add('text-slate-600');
+            });
+
+            if (filter === 'all') {
+                secSiswa.classList.remove('hidden');
+                secSiswi.classList.remove('hidden');
+                btnAll.classList.add('bg-jpkkpurple-800', 'text-jpkkpink-200', 'shadow-sm');
+                btnAll.classList.remove('text-slate-600');
+            } else if (filter === 'siswa') {
+                secSiswa.classList.remove('hidden');
+                secSiswi.classList.add('hidden');
+                btnSiswa.classList.add('bg-jpkkpurple-800', 'text-jpkkpink-200', 'shadow-sm');
+                btnSiswa.classList.remove('text-slate-600');
+            } else if (filter === 'siswi') {
+                secSiswa.classList.add('hidden');
+                secSiswi.classList.remove('hidden');
+                btnSiswi.classList.add('bg-jpkkpurple-800', 'text-jpkkpink-200', 'shadow-sm');
+                btnSiswi.classList.remove('text-slate-600');
+            }
+        }
+
+        // Create HTML for a Warden Card
+        function createWardenCardHTML(warden) {
+            const avatarContent = warden.photo 
+                ? `<img src="${warden.photo}" alt="${warden.name}" class="w-full h-full object-cover object-top">`
+                : `<div class="w-full h-full bg-gradient-to-br from-jpkkpurple-800 to-jpkkpurple-950 flex items-center justify-center text-jpkkpink-300">
+                     <i class="fa-solid fa-user-shield text-2xl"></i>
+                   </div>`;
+
+            if (warden.isHead) {
+                return `
+                    <div onclick="openEditModal('warden', '${warden.id}')" 
+                         class="group relative poster-purple-bg text-white rounded-3xl p-7 text-center shadow-xl border-2 border-jpkkpink-400 hover:-translate-y-1 transition-all duration-300 cursor-pointer">
+                        <div class="absolute top-3 right-3 ${isEditMode ? 'opacity-100 bg-jpkkpink-500 text-white' : 'opacity-0 group-hover:opacity-100 bg-white/15 text-white'} px-2.5 py-1 rounded-full text-[11px] font-bold transition">
+                            <i class="fa-solid fa-pen"></i> Sunting
+                        </div>
+                        <div class="w-24 h-24 mx-auto mb-4 rounded-full p-1 bg-gradient-to-br from-jpkkpink-400 to-jpkkpink-600 shadow-lg">
+                            <div class="w-full h-full rounded-full overflow-hidden">
+                                ${avatarContent}
+                            </div>
+                        </div>
+                        <span class="inline-block px-3.5 py-1 rounded-full text-xs font-extrabold bg-jpkkpink-500 text-white uppercase">
+                            ${warden.role}
+                        </span>
+                        <h3 class="mt-3 font-heading font-bold text-lg text-white uppercase">${warden.name}</h3>
+                        <p class="mt-1 text-xs text-pink-100">${warden.subtitle}</p>
+                        <div class="mt-3 inline-flex items-center gap-1.5 text-xs font-semibold text-jpkkpink-200 bg-jpkkpurple-950/70 px-3 py-1 rounded-full border border-jpkkpink-400/30">
+                            <i class="fa-solid fa-phone"></i> ${warden.phone}
+                        </div>
+                    </div>
+                `;
+            }
+
+            return `
+                <div onclick="openEditModal('warden', '${warden.id}')" 
+                     class="group relative bg-white rounded-3xl p-6 text-center shadow-sm border border-pink-100 hover:border-jpkkpink-500 hover:shadow-md hover:-translate-y-1 transition-all duration-300 cursor-pointer">
+                    <div class="absolute top-3 right-3 ${isEditMode ? 'opacity-100 bg-jpkkpink-500 text-white' : 'opacity-0 group-hover:opacity-100 bg-pink-50 text-jpkkpurple-800'} px-2.5 py-1 rounded-full text-[11px] font-bold transition">
+                        <i class="fa-solid fa-pen"></i> Sunting
+                    </div>
+                    <div class="w-20 h-20 mx-auto mb-4 rounded-full p-1 bg-jpkkpink-400/70 shadow-sm">
+                        <div class="w-full h-full rounded-full overflow-hidden">
+                            ${avatarContent}
+                        </div>
+                    </div>
+                    <span class="inline-block px-3 py-1 rounded-full text-[11px] font-extrabold bg-jpkkpurple-900 text-jpkkpink-200 uppercase">
+                        ${warden.role}
+                    </span>
+                    <h3 class="mt-3 font-heading font-bold text-sm text-jpkkpurple-950 uppercase leading-snug">${warden.name}</h3>
+                    <p class="mt-1 text-xs text-slate-500">${warden.subtitle}</p>
+                    <div class="mt-3 text-xs font-semibold text-jpkkpurple-800">
+                        <i class="fa-solid fa-phone text-jpkkpink-600 mr-1"></i> ${warden.phone}
+                    </div>
+                </div>
+            `;
+        }
+
+        // Render Warden Section
+        function renderWardenChart() {
+            const headContainer = document.getElementById('warden-head');
+            const gridContainer = document.getElementById('warden-grid');
+
+            headContainer.innerHTML = wardenMembers.filter(w => w.isHead).map(createWardenCardHTML).join('');
+            gridContainer.innerHTML = wardenMembers.filter(w => !w.isHead).map(createWardenCardHTML).join('');
+        }
+
+        // Toggle Edit Mode Banner & Visual Cues
+        function toggleEditMode() {
+            isEditMode = !isEditMode;
+            const banner = document.getElementById('editBanner');
+            const btn = document.getElementById('toggleEditModeBtn');
+            const label = document.getElementById('editModeLabel');
+
+            if (isEditMode) {
+                banner.classList.remove('hidden');
+                btn.classList.remove('bg-jpkkpurple-900', 'text-jpkkpink-300');
+                btn.classList.add('bg-jpkkpink-500', 'text-white');
+                label.textContent = 'Tutup Sunting';
+                showToast('Mod Suntingan Aktif', 'Klik pada mana-mana kad JPKK, Ketua Blok atau Warden untuk kemaskini foto & nama.');
+            } else {
+                banner.classList.add('hidden');
+                btn.classList.add('bg-jpkkpurple-900', 'text-jpkkpink-300');
+                btn.classList.remove('bg-jpkkpink-500', 'text-white');
+                label.textContent = 'Mod Sunting';
+            }
+            renderAllCharts();
+        }
+
+        // Open Edit Modal for Specific Member
+        function openEditModal(group, id) {
+            const list = group === 'jpkk'
+                ? jpkkMembers
+                : group === 'ketuablok'
+                    ? ketuaBlokMembers
+                    : wardenMembers;
+            const member = list.find(item => item.id === id);
+            if (!member) return;
+
+            document.getElementById('editGroup').value = group;
+            document.getElementById('editId').value = id;
+            document.getElementById('editRole').value = member.role;
+            document.getElementById('editName').value = member.name;
+            document.getElementById('editSubtitle').value = member.subtitle;
+            document.getElementById('editSubtitleLabel').textContent = group === 'warden'
+                ? 'Lokasi & Blok Tugasan'
+                : 'Keterangan / Jabatan / Blok';
+
+            tempUploadedPhoto = member.photo || '';
+            updateModalPhotoPreview();
+
+            document.getElementById('editModal').classList.remove('hidden');
+        }
+
+        function updateModalPhotoPreview() {
+            const previewImg = document.getElementById('modalPhotoPreview');
+            const defaultIcon = document.getElementById('modalDefaultIcon');
+            const removeBtn = document.getElementById('removePhotoBtn');
+
+            if (tempUploadedPhoto) {
+                previewImg.src = tempUploadedPhoto;
+                previewImg.classList.remove('hidden');
+                defaultIcon.classList.add('hidden');
+                removeBtn.classList.remove('hidden');
+            } else {
+                previewImg.classList.add('hidden');
+                defaultIcon.classList.remove('hidden');
+                removeBtn.classList.add('hidden');
+            }
+        }
+
+        function clearModalPhoto() {
+            tempUploadedPhoto = '';
+            document.getElementById('photoInput').value = '';
+            updateModalPhotoPreview();
+        }
+
+        function closeEditModal() {
+            document.getElementById('editModal').classList.add('hidden');
+            document.getElementById('photoInput').value = '';
+        }
+
+        // Handle Image Upload & Resize via Canvas
+        function handlePhotoUpload(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const img = new Image();
+                img.onload = function() {
+                    const canvas = document.createElement('canvas');
+                    const maxSize = 320;
+                    let width = img.width;
+                    let height = img.height;
+
+                    if (width > height) {
+                        if (width > maxSize) {
+                            height *= maxSize / width;
+                            width = maxSize;
+                        }
+                    } else {
+                        if (height > maxSize) {
+                            width *= maxSize / height;
+                            height = maxSize;
+                        }
+                    }
+                    canvas.width = width;
+                    canvas.height = height;
+                    const ctx = canvas.getContext('2d');
+                    ctx.drawImage(img, 0, 0, width, height);
+
+                    tempUploadedPhoto = canvas.toDataURL('image/jpeg', 0.88);
+                    updateModalPhotoPreview();
+                };
+                img.src = e.target.result;
+            };
+            reader.readAsDataURL(file);
+        }
+
+        // Save Edited Member Data
+        function saveMemberChanges(event) {
+            event.preventDefault();
+            const group = document.getElementById('editGroup').value;
+            const id = document.getElementById('editId').value;
+            const newName = document.getElementById('editName').value.trim().toUpperCase();
+            const newSubtitle = document.getElementById('editSubtitle').value.trim();
+
+            const list = group === 'jpkk'
+                ? jpkkMembers
+                : group === 'ketuablok'
+                    ? ketuaBlokMembers
+                    : wardenMembers;
+            const index = list.findIndex(item => item.id === id);
+
+            if (index !== -1) {
+                list[index].name = newName;
+                list[index].subtitle = newSubtitle;
+                list[index].photo = tempUploadedPhoto;
+
+                try {
+                    localStorage.setItem(STORAGE_KEYS.jpkk, JSON.stringify(jpkkMembers));
+                    localStorage.setItem(STORAGE_KEYS.ketuaBlok, JSON.stringify(ketuaBlokMembers));
+                    localStorage.setItem(STORAGE_KEYS.warden, JSON.stringify(wardenMembers));
+                } catch (e) {
+                    console.warn('Storan penuh, perubahan disimpan dalam sesi semasa.');
+                }
+
+                renderAllCharts();
+                closeEditModal();
+                showToast('Maklumat Dikemaskini', `Profil ${list[index].role} telah berjaya disimpan.`);
+            }
+        }
+
+        // Reset Data to Original Official Poster Data
+        function resetDefaultData() {
+            localStorage.removeItem(STORAGE_KEYS.jpkk);
+            localStorage.removeItem(STORAGE_KEYS.ketuaBlok);
+            localStorage.removeItem(STORAGE_KEYS.warden);
+            jpkkMembers = JSON.parse(JSON.stringify(defaultJpkkData));
+            ketuaBlokMembers = JSON.parse(JSON.stringify(defaultKetuaBlokData));
+            wardenMembers = JSON.parse(JSON.stringify(defaultWardenData));
+            renderAllCharts();
+            showToast('Set Semula Selesai', 'Carta organisasi telah dikembalikan kepada maklumat asal poster PTSS.');
+        }
+
+        // Handle Student Feedback / Maintenance Form Submission
+        function handleAduanSubmit(event) {
+            event.preventDefault();
+            const nama = document.getElementById('namaPengadu').value.trim();
+            const blok = document.getElementById('blokBilik').value;
+            const kategori = document.getElementById('kategoriAduan').value;
+            const refNo = 'JPKK-PTSS-' + Math.floor(1000 + Math.random() * 9000);
+
+            document.getElementById('aduanForm').reset();
+            showToast(
+                `Laporan Diterima (${refNo})`,
+                `Terima kasih ${nama}. Aduan untuk ${blok} (${kategori}) telah direkodkan.`
+            );
+        }
+
+        // Toast Notification Helper
+        let toastTimeout;
+        function showToast(title, message) {
+            const toast = document.getElementById('toastNotification');
+            document.getElementById('toastTitle').textContent = title;
+            document.getElementById('toastMessage').textContent = message;
+
+            toast.classList.remove('translate-y-24', 'opacity-0');
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('translate-y-24', 'opacity-0');
+            }, 4500);
+        }
+
+        // Mobile Menu Toggle
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            const icon = document.getElementById('mobileMenuIcon');
+            menu.classList.toggle('hidden');
+            if (menu.classList.contains('hidden')) {
+                icon.classList.remove('fa-xmark');
+                icon.classList.add('fa-bars');
+            } else {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-xmark');
+            }
+        }
+
+        function closeMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            const icon = document.getElementById('mobileMenuIcon');
+            menu.classList.add('hidden');
+            icon.classList.remove('fa-xmark');
+            icon.classList.add('fa-bars');
+        }
+
+        // Initialize on page load
+        window.addEventListener('DOMContentLoaded', initData);
+    </script>
+</body>
+</html>
